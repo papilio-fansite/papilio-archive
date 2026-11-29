@@ -350,7 +350,7 @@ export const lives=[
     "venue": "下北沢 DY CUBE",
     "status": "past",
     "source": "https://tiget.net/events/519466",
-    "setlist": [{"title":"stay just the way you are"},{"title":"サルビア"},{"title":"trailer"},{"title":"poison"},{"title":"てのひら"},{"title":"No Perfect"}],
+    "setlist": [{"title":"stay just the way you are"},{"title":"サルビア"},{"title":"trailer"},{"title":"poison"},{"title":"tenohira"},{"title":"No Perfect"}],
     "posts": [{"platform":"X","account":"PapiLio","type":"公演関連投稿","label":"PapiLio｜10月12日 感性の法則「掌」関連投稿","url":"https://x.com/papilio_osaka/status/2109725479179788626"}],
     "videos": [],
     "open": "18:25",
@@ -451,7 +451,7 @@ export const lives=[
         {"title": "あといっぽ"},
         {"title": "Stay just the way you are"},
         {"title": "泡沫"},
-        {"title": "掌", "note": "tenohira"}
+        {"title": "tenohira"}
       ],
       "setlistImage": {"src": "./papilio-2026-11-24-setlist.webp", "alt": "2026年11月24日 someno kyoto 手書きセットリスト", "label": "セットリスト（PapiLio公式Instagramストーリー）"},
       "posts": [
