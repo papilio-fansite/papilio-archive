@@ -523,3 +523,8 @@ export const news=[
   {date:'2026.11.28',time:null,title:'HOMEのデザインを変更しました',description:'トップページの文章をひとつにまとめ、NEWS欄を新設しました。',href:'#/'},
   {date:'2026.11.23',time:null,title:'LIVEに路上ライブの記録を追加しました',description:'路上ライブの記録を、代表動画へのリンク付きで掲載しています。公演と路上ライブはタブで切り替えて表示します。',href:'#/live/street'}
 ];
+
+// 出演メディア（ラジオなど）。spotifyはエピソードの公開URLで、埋め込みURLはapp.js側で組み立てます。
+export const mediaAppearances=[
+  {kind:'RADIO',date:'2026.12.04',part:'前編',program:'MAGIC+CAMPのまじかるきゃんぴんぐ',station:'阿波座nbステーション',note:'PapiLio初のラジオ出演。結成の話と「サルビア」フルオンエア。',episodeTitle:'#14 MAGIC+CAMPのまじかるきゃんぴんぐ ゲスト:PapiLio(Vo. RuRu&Key. ゆっけ)',duration:'35分59秒',spotify:'https://open.spotify.com/episode/7hcRLgmpAdYxXGedjW9Tk7'}
+];
