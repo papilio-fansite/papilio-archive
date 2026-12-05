@@ -519,6 +519,7 @@ export const socials=[{name:'Instagram',mark:'↗',description:'写真と最新�
 
 // サイト更新履歴。日時が不明な過去の更新は時刻を記載しません。
 export const news=[
+  {date:'2026.12.05',time:null,title:'MEDIAページを新設しました',description:'出演メディアをまとめる「MEDIA」ページを新設しました。ラジオ「まじかるきゃんぴんぐ」前編は、Spotifyプレイヤーでそのまま聴けます。',href:'#/media'},
   {date:'2026.11.28',time:null,title:'ラジオ「まじかるきゃんぴんぐ」に出演します',description:'阿波座nbステーションのネットラジオにゲスト出演。本編は12月4日・18日（金）21:00に公開予定で、「サルビア」もフルで流れます。',href:'https://www.instagram.com/reel/DgRBe2nstpu/'},
   {date:'2026.11.28',time:null,title:'HOMEのデザインを変更しました',description:'トップページの文章をひとつにまとめ、NEWS欄を新設しました。',href:'#/'},
   {date:'2026.11.23',time:null,title:'LIVEに路上ライブの記録を追加しました',description:'路上ライブの記録を、代表動画へのリンク付きで掲載しています。公演と路上ライブはタブで切り替えて表示します。',href:'#/live/street'}
