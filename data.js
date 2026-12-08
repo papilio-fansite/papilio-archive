@@ -429,7 +429,7 @@ export const lives=[
     "performers": "PapiLio／福寿たいき／Ei／佐久間丈幸",
     "setlist": [],
     "posts": [],
-    "videos": [],
+    "videos": [{"platform":"Instagram","type":"リール動画","label":"10月21日 Instagramリール「tell me baby」","url":"https://www.instagram.com/reel/DfOgW5NMEp_/"},{"platform":"Instagram","type":"リール動画","label":"10月21日 Instagramリール「No Perfect」","url":"https://www.instagram.com/reel/Dft1dn3sqYU/"},{"platform":"Instagram","type":"リール動画","label":"10月21日 Instagramリール「poison」","url":"https://www.instagram.com/reel/DgrvYHxO26H/"}],
     "note": "PapiLioがトリを担当。会場掲示の出演者・開演時間・料金を確認済み。",
     "images": [{"src":"./papilio_2026-10-21_live.webp","alt":"2026年10月21日 LoversRock 会場掲示写真","label":"会場掲示写真"}]
   },
