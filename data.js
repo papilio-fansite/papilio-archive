@@ -464,15 +464,7 @@ export const lives=[
           }
       ],
       "videos": [
-          {"platform":"Instagram","type":"リール動画","label":"11月24日 Instagramリール「泡沫」","url":"https://www.instagram.com/reel/DgxNgpTMp4y/"},
-          {
-              "label": "配信チケット（ツイキャス）",
-              "url": "https://www.twitcasting.tv/somenokyoto/shopcart/459997"
-          },
-          {
-              "label": "来場予約（TIGET）",
-              "url": "https://tiget.net/events/532021"
-          }
+          {"platform":"Instagram","type":"リール動画","label":"11月24日 Instagramリール「泡沫」","url":"https://www.instagram.com/reel/DgxNgpTMp4y/"}
       ],
     "images": [{"src":"./papilio-2026-11-24-flyer.webp","alt":"2026年11月24日 つきあかりのうた 公演フライヤー","label":"公演フライヤー"}]
   },
