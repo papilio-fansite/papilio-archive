@@ -464,6 +464,7 @@ export const lives=[
           }
       ],
       "videos": [
+          {"platform":"Instagram","type":"リール動画","label":"11月24日 Instagramリール「泡沫」","url":"https://www.instagram.com/reel/DgxNgpTMp4y/"},
           {
               "label": "配信チケット（ツイキャス）",
               "url": "https://www.twitcasting.tv/somenokyoto/shopcart/459997"
