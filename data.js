@@ -450,7 +450,7 @@ export const lives=[
         {"title": "Love Life", "note": "orange pekoe カバー"},
         {"title": "あといっぽ"},
         {"title": "Stay just the way you are"},
-        {"title": "泡沫"},
+        {"title": "うたかた"},
         {"title": "tenohira"}
       ],
       "setlistImage": {"src": "./papilio-2026-11-24-setlist.webp", "alt": "2026年11月24日 someno kyoto 手書きセットリスト", "label": "セットリスト（PapiLio公式Instagramストーリー）"},
@@ -465,7 +465,7 @@ export const lives=[
       ],
       "videos": [
           {"platform":"Instagram","type":"リール動画","label":"11月24日 Instagramリール「Stay just the way you are」","url":"https://www.instagram.com/reel/Dg7Z2xss3TI/"},
-          {"platform":"Instagram","type":"リール動画","label":"11月24日 Instagramリール「泡沫」","url":"https://www.instagram.com/reel/DgxNgpTMp4y/"},
+          {"platform":"Instagram","type":"リール動画","label":"11月24日 Instagramリール「うたかた」","url":"https://www.instagram.com/reel/DgxNgpTMp4y/"},
           {"platform":"Instagram","type":"リール動画","label":"11月24日 Instagramリール「tenohira」","url":"https://www.instagram.com/reel/Dg44ZJyS_nL/"}
       ],
     "images": [{"src":"./papilio-2026-11-24-flyer.webp","alt":"2026年11月24日 つきあかりのうた 公演フライヤー","label":"公演フライヤー"}]
