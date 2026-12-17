@@ -475,7 +475,7 @@ export const lives=[
     "title": "PapiLio 1st Anniversary LIVE",
     "date": "2026-12-16",
     "venue": "南堀江knave",
-    "status": "upcoming",
+    "status": "past",
     "source": null,
     "setlist": [],
     "posts": [],
@@ -484,21 +484,21 @@ export const lives=[
     "start": "19:00",
     "price": "前売 ¥3,000／当日 ¥3,500（別途1ドリンク）",
     "performers": "PapiLio／橋口有加／瑚雪／瀧本結月",
-    "stream": "配信 ¥2,500（ツイキャスプレミア、アーカイブ2週間）",
-    "note": "PapiLio 1周年記念ライブ。会場：大阪府大阪市西区南堀江3丁目11-21 Tall Valley。問い合わせ：papilionne8888@gmail.com。",
+    "stream": "配信 ¥2,500（ツイキャスプレミア、アーカイブ約2週間＝12月30日ごろまで。正確な終了時刻は未確認）",
+    "note": "PapiLio 1周年記念ライブ。会場：大阪府大阪市西区南堀江3丁目11-21 Tall Valley。問い合わせ：papilionne8888@gmail.com。2026年12月16日に開催されました。",
     "images": [{"src":"./papilio-2026-12-16-flyer.webp","alt":"2026年12月16日 PapiLio 1st Anniversary LIVE 公演フライヤー","label":"公演フライヤー"}]
   },
   {
     "id": "2027-01-15",
     "title": "タイトル未定",
     "date": "2027-01-15",
-    "venue": "未定",
+    "venue": "南堀江knave",
     "status": "upcoming",
     "source": null,
     "setlist": [],
     "posts": [],
     "videos": [],
-    "note": "詳細未定（2026年11月28日時点）。分かり次第、更新します。",
+    "note": "会場は南堀江knave。タイトル等の詳細は分かり次第、更新します。",
     "images": []
   }
 ];
@@ -514,6 +514,7 @@ export const socials=[{name:'Instagram',mark:'↗',description:'写真と最新�
 
 // サイト更新履歴。日時が不明な過去の更新は時刻を記載しません。
 export const news=[
+  {date:'2026.12.17',time:null,title:'「PapiLio 1st Anniversary LIVE」を公演記録に追加しました',description:'2026年12月16日に南堀江knaveで開催された1周年記念ライブを、LIVEの過去公演に記録しました。配信アーカイブはツイキャスプレミアで約2週間（12月30日ごろまで）視聴できます。正確な終了時刻は未確認です。',href:'#/live/2026-12-16'},
   {date:'2026.12.05',time:null,title:'MEDIAページを新設しました',description:'出演メディアをまとめる「MEDIA」ページを新設しました。ラジオ「まじかるきゃんぴんぐ」前編は、Spotifyプレイヤーでそのまま聴けます。',href:'#/media'},
   {date:'2026.11.28',time:null,title:'ラジオ「まじかるきゃんぴんぐ」に出演します',description:'阿波座nbステーションのネットラジオにゲスト出演。本編は12月4日・18日（金）21:00に公開予定で、「サルビア」もフルで流れます。',href:'https://www.instagram.com/reel/DgRBe2nstpu/'},
   {date:'2026.11.28',time:null,title:'HOMEのデザインを変更しました',description:'トップページの文章をひとつにまとめ、NEWS欄を新設しました。',href:'#/'},
