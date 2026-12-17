@@ -477,7 +477,15 @@ export const lives=[
     "venue": "南堀江knave",
     "status": "past",
     "source": null,
-    "setlist": [],
+    "setlist": [
+      {"title": "Trailer"},
+      {"title": "サルビア"},
+      {"title": "Stay just the way you are"},
+      {"title": "うたかた"},
+      {"title": "君は生きている"},
+      {"title": "tenohira"},
+      {"title": "No Perfect", "note": "アンコール"}
+    ],
     "posts": [],
     "videos": [{"label":"配信チケット（ツイキャスプレミア）","url":"https://premier.twitcasting.tv/c:knave__/shopcart/463784"}],
     "open": "18:30",
