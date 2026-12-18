@@ -506,7 +506,7 @@ export const lives=[
   },
   {
     "id": "2027-01-15",
-    "title": "タイトル未定",
+    "title": "NaturalWomanSP",
     "date": "2027-01-15",
     "venue": "南堀江knave",
     "status": "upcoming",
@@ -514,7 +514,11 @@ export const lives=[
     "setlist": [],
     "posts": [],
     "videos": [],
-    "note": "会場は南堀江knave。タイトル等の詳細は分かり次第、更新します。",
+    "open": "18:00",
+    "start": "18:30",
+    "appearance": "19:50〜20:20（3番手）",
+    "price": "前売 ¥3,000／当日 ¥3,500（別途1ドリンク）",
+    "note": "2027年1発目のライブ。公式Instagramストーリーズで告知。",
     "images": []
   }
 ];
@@ -530,6 +534,7 @@ export const socials=[{name:'Instagram',mark:'↗',description:'写真と最新�
 
 // サイト更新履歴。日時が不明な過去の更新は時刻を記載しません。
 export const news=[
+  {date:'2026.12.18',time:null,title:'2027年1月15日「NaturalWomanSP」の詳細を更新しました',description:'2027年1発目のライブは1月15日（金）南堀江knave「NaturalWomanSP」。open 18:00／start 18:30、PapiLioの出番は3番手19:50〜20:20です。',href:'#/live/2027-01-15'},
   {date:'2026.12.17',time:null,title:'「PapiLio 1st Anniversary LIVE」を公演記録に追加しました',description:'2026年12月16日に南堀江knaveで開催された1周年記念ライブを、LIVEの過去公演に記録しました。配信アーカイブはツイキャスプレミアで約2週間（12月30日ごろまで）視聴できます。正確な終了時刻は未確認です。',href:'#/live/2026-12-16'},
   {date:'2026.12.05',time:null,title:'MEDIAページを新設しました',description:'出演メディアをまとめる「MEDIA」ページを新設しました。ラジオ「まじかるきゃんぴんぐ」前編は、Spotifyプレイヤーでそのまま聴けます。',href:'#/media'},
   {date:'2026.11.28',time:null,title:'ラジオ「まじかるきゃんぴんぐ」に出演します',description:'阿波座nbステーションのネットラジオにゲスト出演。本編は12月4日・18日（金）21:00に公開予定で、「サルビア」もフルで流れます。',href:'https://www.instagram.com/reel/DgRBe2nstpu/'},
