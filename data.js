@@ -484,7 +484,10 @@ export const lives=[
       {"title": "うたかた"},
       {"title": "君は生きている"},
       {"title": "tenohira"},
-      {"title": "No Perfect", "note": "アンコール"}
+      {"title": "No Perfect", "note": "アンコール"},
+      {"title": "ここで息をして", "note": "eill cover／with 瑚雪"},
+      {"title": "アイノカタチ", "note": "MISIA cover／with 橋口有加"},
+      {"title": "ばっか", "note": "瀧本結月 cover／with 瀧本結月"}
     ],
     "posts": [
       {"platform":"X","account":"PapiLio","type":"公演関連投稿","label":"12月17日 PapiLio公式X投稿","url":"https://x.com/papilio_osaka/status/2133549313888583938"},
@@ -497,7 +500,7 @@ export const lives=[
     "price": "前売 ¥3,000／当日 ¥3,500（別途1ドリンク）",
     "performers": "PapiLio／橋口有加／瑚雪／瀧本結月",
     "stream": "配信 ¥2,500（ツイキャスプレミア、アーカイブ約2週間＝12月30日ごろまで。正確な終了時刻は未確認）",
-    "note": "PapiLio 1周年記念ライブ。会場：大阪府大阪市西区南堀江3丁目11-21 Tall Valley。問い合わせ：papilionne8888@gmail.com。2026年12月16日に開催されました。共演の瑚雪・橋口有加・瀧本結月と1曲ずつコラボ（ここで息をして（eill cover）with 瑚雪／アイノカタチ（MISIA cover）with 橋口有加／ばっか（瀧本結月 cover）with 瀧本結月）。",
+    "note": "PapiLio 1周年記念ライブ。会場：大阪府大阪市西区南堀江3丁目11-21 Tall Valley。問い合わせ：papilionne8888@gmail.com。2026年12月16日に開催されました。",
     "images": [{"src":"./papilio-2026-12-16-flyer.webp","alt":"2026年12月16日 PapiLio 1st Anniversary LIVE 公演フライヤー","label":"公演フライヤー"}]
   },
   {
