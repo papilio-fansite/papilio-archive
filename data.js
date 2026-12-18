@@ -497,7 +497,7 @@ export const lives=[
     "price": "前売 ¥3,000／当日 ¥3,500（別途1ドリンク）",
     "performers": "PapiLio／橋口有加／瑚雪／瀧本結月",
     "stream": "配信 ¥2,500（ツイキャスプレミア、アーカイブ約2週間＝12月30日ごろまで。正確な終了時刻は未確認）",
-    "note": "PapiLio 1周年記念ライブ。会場：大阪府大阪市西区南堀江3丁目11-21 Tall Valley。問い合わせ：papilionne8888@gmail.com。2026年12月16日に開催されました。",
+    "note": "PapiLio 1周年記念ライブ。会場：大阪府大阪市西区南堀江3丁目11-21 Tall Valley。問い合わせ：papilionne8888@gmail.com。2026年12月16日に開催されました。共演の瑚雪・橋口有加・瀧本結月と1曲ずつコラボ（ここで息をして（eill cover）with 瑚雪／アイノカタチ（MISIA cover）with 橋口有加／ばっか（瀧本結月 cover）with 瀧本結月）。",
     "images": [{"src":"./papilio-2026-12-16-flyer.webp","alt":"2026年12月16日 PapiLio 1st Anniversary LIVE 公演フライヤー","label":"公演フライヤー"}]
   },
   {
