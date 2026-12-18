@@ -478,16 +478,17 @@ export const lives=[
     "status": "past",
     "source": null,
     "setlist": [
+      {"title": "ここで息をして", "note": "eill cover／with 瑚雪", "unnumbered": true},
+      {"title": "アイノカタチ", "note": "MISIA cover／with 橋口有加", "unnumbered": true},
+      {"title": "ばっか", "note": "瀧本結月 cover／with 瀧本結月", "unnumbered": true},
       {"title": "Trailer"},
       {"title": "サルビア"},
       {"title": "Stay just the way you are"},
       {"title": "うたかた"},
       {"title": "君は生きている"},
       {"title": "tenohira"},
-      {"title": "No Perfect", "note": "アンコール"},
-      {"title": "ここで息をして", "note": "eill cover／with 瑚雪"},
-      {"title": "アイノカタチ", "note": "MISIA cover／with 橋口有加"},
-      {"title": "ばっか", "note": "瀧本結月 cover／with 瀧本結月"}
+      {"divider": "アンコール"},
+      {"title": "No Perfect"}
     ],
     "posts": [
       {"platform":"X","account":"PapiLio","type":"公演関連投稿","label":"12月17日 PapiLio公式X投稿","url":"https://x.com/papilio_osaka/status/2133549313888583938"},
