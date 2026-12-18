@@ -486,7 +486,11 @@ export const lives=[
       {"title": "tenohira"},
       {"title": "No Perfect", "note": "アンコール"}
     ],
-    "posts": [],
+    "posts": [
+      {"platform":"X","account":"PapiLio","type":"公演関連投稿","label":"12月17日 PapiLio公式X投稿","url":"https://x.com/papilio_osaka/status/2133549313888583938"},
+      {"platform":"Instagram","account":"瀧本結月","type":"公演関連写真投稿","label":"12月17日 瀧本結月 Instagram投稿","url":"https://www.instagram.com/p/DhDLyFgGDT7/"},
+      {"platform":"Instagram","account":"橋口有加","type":"公演関連写真投稿","label":"12月17日 橋口有加 Instagram投稿","url":"https://www.instagram.com/p/DhDu8Zeo4ZG/"}
+    ],
     "videos": [{"label":"配信チケット（ツイキャスプレミア）","url":"https://premier.twitcasting.tv/c:knave__/shopcart/463784"}],
     "open": "18:30",
     "start": "19:00",
