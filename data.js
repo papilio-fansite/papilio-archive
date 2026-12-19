@@ -495,7 +495,10 @@ export const lives=[
       {"platform":"Instagram","account":"瀧本結月","type":"公演関連写真投稿","label":"12月17日 瀧本結月 Instagram投稿","url":"https://www.instagram.com/p/DhDLyFgGDT7/"},
       {"platform":"Instagram","account":"橋口有加","type":"公演関連写真投稿","label":"12月17日 橋口有加 Instagram投稿","url":"https://www.instagram.com/p/DhDu8Zeo4ZG/"}
     ],
-    "videos": [{"label":"配信チケット（ツイキャスプレミア）","url":"https://premier.twitcasting.tv/c:knave__/shopcart/463784"}],
+    "videos": [
+      {"label":"配信チケット（ツイキャスプレミア）","url":"https://premier.twitcasting.tv/c:knave__/shopcart/463784"},
+      {"platform":"Instagram","type":"リール動画","label":"12月19日 瀧本結月 Instagramリール「ばっか」","url":"https://www.instagram.com/reel/DhIRy0cBYtu/"}
+    ],
     "open": "18:30",
     "start": "19:00",
     "price": "前売 ¥3,000／当日 ¥3,500（別途1ドリンク）",
