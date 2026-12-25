@@ -550,5 +550,5 @@ export const news=[
 // 出演メディア（ラジオなど）。spotifyはエピソードの公開URLで、埋め込みURLはapp.js側で組み立てます。
 export const mediaAppearances=[
   {kind:'RADIO',date:'2026.12.04',part:'前編',program:'MAGIC+CAMPのまじかるきゃんぴんぐ',station:'阿波座nbステーション',note:'PapiLio初のラジオ出演。結成の話と「サルビア」フルオンエア。',episodeTitle:'#15 MAGIC+CAMPのまじかるきゃんぴんぐ ゲスト:PapiLio(Vo. RuRu&Key. ゆっけ)',duration:'35分59秒',spotify:'https://open.spotify.com/episode/7hcRLgmpAdYxXGedjW9Tk7'},
-  {kind:'RADIO',date:'2026.12.18',part:'後編',program:'MAGIC+CAMPのまじかるきゃんぴんぐ',station:'阿波座nbステーション',note:'PapiLio初のラジオ出演・後編。',episodeTitle:'#16 MAGIC+CAMPのまじかるきゃんぴんぐ ゲスト:PapiLio(Vo. RuRu&Key. ゆっけ)後編',duration:'36分53秒',spotify:'https://open.spotify.com/episode/3pass6ji3zJlxj5Kh4SwEC'}
+  {kind:'RADIO',date:'2026.12.18',part:'後編',program:'MAGIC+CAMPのまじかるきゃんぴんぐ',station:'阿波座nbステーション',note:'PapiLio初のラジオ出演・後編。',episodeTitle:'#16 MAGIC+CAMPのまじかるきゃんぴんぐ ゲスト:PapiLio(Vo. RuRu&Key. ゆっけ)後編',duration:'36分53秒',spotify:'https://open.spotify.com/episode/3pass6ji3zJlxj5Kh4SwEC',reel:'https://www.instagram.com/reel/DhULXRYS-sM/',reelLabel:'阿波座nbステーション公式 Instagramリール（後編の紹介動画）'}
 ];
