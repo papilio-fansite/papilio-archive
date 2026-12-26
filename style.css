@@ -33,3 +33,5 @@
 
 .setlist li.unnumbered,.setlist li.divider{list-style:none}
 .setlist li.divider{color:var(--accent);letter-spacing:2px;font-size:11px;padding:18px 10px 2px}
+
+.street-card .street-date{color:var(--accent);letter-spacing:.05em;margin:0 0 6px}
